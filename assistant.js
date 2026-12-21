@@ -22,6 +22,7 @@ const RAJA_KB = {
     "Expense Platform — Next.js, TypeScript, PostgreSQL & Prisma with duplicate-safe CSV imports and idempotent recurring expenses.",
     "Todo App — Built a secure, zero-dependency backend using Node.js, featuring custom authentication, REST APIs, token security, and atomic data persistence. Deployed with Docker and Render, focusing on security, performance, and scalability.",
     "NEXORA HRMS — A full-stack HR management system built with React, TypeScript, Node.js/Express, PostgreSQL and Prisma. It covers employees, attendance, leave, payroll with PDF payslips, recruitment, performance and tasks, secured with JWT authentication and role-based access for Admin, HR, Manager and Employee.",
+    "Built NEXORA, a multi-tenant HRMS SaaS (React, TypeScript, Express, PostgreSQL/Prisma) with per-company data isolation, JWT and role-based security, Razorpay subscription billing, and payroll, attendance, leave, recruitment, performance and task modules, deployed on Render.",
   ].map((p, i) => `${i + 1}. ${p}`).join("\n"),
   education: "Final-year BCA (Honours) at Kingston College of Science, West Bengal State University — expected graduation May 2027, CGPA 7.0.",
   certifications: "Machine Learning (IBM SkillsBuild) and SQL & PL/SQL (MSME Tool Room, Kolkata), 2025–2026.",
@@ -31,7 +32,7 @@ const RAJA_KB = {
   aboutraja: "I'm a passionate coder and web developer who enjoys turning ideas into modern, interactive and user-friendly digital experiences. I work with Python, C++, HTML, CSS, JavaScript, SQL and web development tools while continuously improving my problem-solving skills.\nBeyond coding, I'm passionate about fitness and gaming — the gym keeps me disciplined, focused and consistent, while gaming feeds my creativity, strategy and interest in interactive experiences.\nMy goal is to combine technology, creativity and continuous learning to build projects that are both functional and impressive.",
   languages_spoken: "English and Hindi.",
   contact: {
-    email: "kcsrajasahu@gmail.com",
+    email: "rajasaw429@gmail.com",
     phone: "+91 6290806243",
     github: "github.com/RajaSahu89",
     linkedin: "linkedin.com/in/raja-sahu-05137a410",
